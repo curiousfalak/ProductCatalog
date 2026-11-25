@@ -1,0 +1,23 @@
+
+<resources>
+    <string name="app_name">Product Catalog</string>
+    <string name="search_hint">Search products</string>
+    <string name="clear_search">Clear search</string>
+    <string name="back">Back</string>
+    <string name="sort">Sort</string>
+    <string name="sort_default">Featured</string>
+    <string name="sort_price_low_high">Price: low to high</string>
+    <string name="sort_price_high_low">Price: high to low</string>
+    <string name="sort_rating">Top rated</string>
+    <string name="retry">Retry</string>
+    <string name="empty_results">No products found. Try a different search or filter.</string>
+    <string name="error_network">No internet connection. Check your network and try again.</string>
+    <string name="error_server">The server had a problem. Please try again.</string>
+    <string name="error_unknown">Something went wrong. Please try again.</string>
+    <string name="discount_off">%1$d%% OFF</string>
+    <string name="in_stock">%1$d in stock</string>
+    <string name="out_of_stock">Out of stock</string>
+    <string name="description_title">Description</string>
+    <string name="reviews_title">Customer reviews</string>
+    <string name="no_reviews">No reviews yet.</string>
+</resources>
