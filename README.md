@@ -7,7 +7,7 @@ An Android app that shows products from an external API, with search, category f
 
 | Product list | Search | Product details |
 |---|---|---|
-| ![list](productlist.jpeg) | ![search](productsearch.jpeg) | ![detail](productdetails.jpeg) |
+| ![list](productlist.jpeg) | ![search](search.jpeg) | ![detail](productdetails.jpeg) |
 
 ## Features
 
